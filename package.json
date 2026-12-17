@@ -1,0 +1,23 @@
+{
+  "name": "playwright_repo_itskills_up2",
+  "version": "1.0.0",
+  "description": "Playwright concept practice",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MyGithub7777/Playwright_Repo_ItSkills_up2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MyGithub7777/Playwright_Repo_ItSkills_up2/issues"
+  },
+  "homepage": "https://github.com/MyGithub7777/Playwright_Repo_ItSkills_up2#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
